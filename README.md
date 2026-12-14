@@ -64,3 +64,22 @@ cargo run --release --bin chronos-analyze -- telemetry.jsonl
 
 Chronos Pulse is distributed under the Chronos Pulse Source-Available Licence 1.0 (`LicenseRef-Chronos-Pulse-Source-Available-1.0`). Individuals may use it freely, including on Linux; Linux distributions must obtain the author's prior written permission to package or redistribute it. See `LICENSE` and `LICENSING.md`.
 
+## Install
+
+### Build from source
+
+```sh
+git clone https://github.com/SimoesCTT/chronos-pulse.git
+cd chronos-pulse
+cargo build --workspace --release --locked
+cargo test --workspace --locked
+```
+
+### Packages
+
+Author-published Linux packages (dnf/zypper repository) are being set up at
+<https://github.com/SimoesCTT/packages>. These are published by the author
+directly; Linux distributions (including Fedora/Copr and openSUSE) may not
+package or redistribute this software without prior written permission, per
+the licence in `LICENSE` (see `LICENSING.md` where present). Individual use
+is permitted under that licence.
