@@ -6,7 +6,7 @@ Summary:        100% pure-Rust phase-space system telemetry daemon and TUI
 # Disable debuginfo generation to prevent rpmbuild shebang errors on vendored crates
 %define debug_package %{nil}
 
-License:        MIT
+License:        LicenseRef-Chronos-Pulse-Source-Available-1.0
 URL:            https://github.com/SimoesCTT/chronos-pulse
 Source0:        %{name}-%{version}.tar.gz
 
@@ -20,6 +20,11 @@ designed to completely replace conventional linear monitoring tools. By projecti
 real-time Linux kernel hardware metrics onto continuous 2D phase-space trajectories 
 and harmonic resonance models, it instantly surfaces scheduler stutters, thermal 
 throttle events, and performance anomalies at 60 FPS.
+
+
+Source-available licence: Linux distributions must obtain the author's
+prior written permission to package or redistribute this software.
+This package is published by the author; see LICENSING.md.
 
 %prep
 %autosetup -n %{name}-%{version}
@@ -44,7 +49,7 @@ install -D -p -m 0755 target/release/chronos-analyze %{buildroot}%{_bindir}/chro
 %{_bindir}/chronos-pulse
 %{_bindir}/chronos-analyze
 %license LICENSE
-%doc README.md
+%doc README.md LICENSING.md
 
 %changelog
 * Thu Nov 19 2026 Americo Simoes <amexsimoes@gmail.com> - 0.1.0-1

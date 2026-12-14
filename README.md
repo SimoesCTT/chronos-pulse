@@ -60,5 +60,7 @@ To run the built-in pure-Rust analyzer report against a recorded JSONL log:
 
 cargo run --release --bin chronos-analyze -- telemetry.jsonl
 
-License
-Distributed under the MIT License. See LICENSE for details.
+## License
+
+Chronos Pulse is distributed under the Chronos Pulse Source-Available Licence 1.0 (`LicenseRef-Chronos-Pulse-Source-Available-1.0`). Individuals may use it freely, including on Linux; Linux distributions must obtain the author's prior written permission to package or redistribute it. See `LICENSE` and `LICENSING.md`.
+

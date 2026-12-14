@@ -3,7 +3,7 @@ name = "temporal-tui"
 version.workspace = true
 edition.workspace = true
 authors.workspace = true
-license.workspace = true
+license-file.workspace = true
 
 [[bin]]
 name = "chronos-pulse"
