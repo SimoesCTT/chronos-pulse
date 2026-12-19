@@ -1,5 +1,11 @@
 # Chronos Pulse
 
+
+<!-- payhip-funnel -->
+> **▶ Get Linux Chronos ready to use:** [Buy on Payhip — instant download](https://payhip.com/b/0KeoT?utm_source=github&utm_medium=readme&utm_campaign=chronos-pulse) · Support: amexsimoes@gmail.com
+> Prefer building from source? This repo has you covered — see the install/build docs below.
+<!-- /payhip-funnel -->
+
 **Chronos Pulse** is a 100% pure-Rust, zero-FFI, phase-space system telemetry daemon and real-time terminal diagnostics suite. It breaks away from traditional linear time-series monitoring (`htop`, Prometheus, heavy metrics exporters) by mapping live hardware resource dynamics directly onto continuous temporal phase fields and harmonic resonance models.
 
 ---
